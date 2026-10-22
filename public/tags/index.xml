@@ -9,7 +9,77 @@
     <managingEditor>adriandelima.musician@gmail.com (Adrian de Lima)</managingEditor>
     <webMaster>adriandelima.musician@gmail.com (Adrian de Lima)</webMaster>
     <copyright>&amp;copy; Adrian de Lima 2026</copyright>
-    <lastBuildDate>Wed, 30 Sep 2026 13:05:10 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 22 Oct 2026 19:59:17 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Gabriel</title>
+      <link>http://localhost:1313/tags/gabriel/</link>
+      <pubDate>Thu, 22 Oct 2026 19:59:17 +0000</pubDate>
+      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
+      <guid>http://localhost:1313/tags/gabriel/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>How Great Thou Art</title>
+      <link>http://localhost:1313/tags/how-great-thou-art/</link>
+      <pubDate>Thu, 22 Oct 2026 19:59:17 +0000</pubDate>
+      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
+      <guid>http://localhost:1313/tags/how-great-thou-art/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Mission</title>
+      <link>http://localhost:1313/tags/mission/</link>
+      <pubDate>Thu, 22 Oct 2026 19:59:17 +0000</pubDate>
+      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
+      <guid>http://localhost:1313/tags/mission/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Morricone</title>
+      <link>http://localhost:1313/tags/morricone/</link>
+      <pubDate>Thu, 22 Oct 2026 19:59:17 +0000</pubDate>
+      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
+      <guid>http://localhost:1313/tags/morricone/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Oboe</title>
+      <link>http://localhost:1313/tags/oboe/</link>
+      <pubDate>Thu, 22 Oct 2026 19:59:17 +0000</pubDate>
+      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
+      <guid>http://localhost:1313/tags/oboe/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Piano Guys</title>
+      <link>http://localhost:1313/tags/piano-guys/</link>
+      <pubDate>Thu, 22 Oct 2026 19:59:17 +0000</pubDate>
+      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
+      <guid>http://localhost:1313/tags/piano-guys/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Violin</title>
+      <link>http://localhost:1313/tags/violin/</link>
+      <pubDate>Thu, 22 Oct 2026 19:59:17 +0000</pubDate>
+      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
+      <guid>http://localhost:1313/tags/violin/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>Bridge</title>
@@ -127,16 +197,6 @@
       <pubDate>Thu, 04 Jun 2026 16:31:04 +0000</pubDate>
       <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
       <guid>http://localhost:1313/tags/uob/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Violin</title>
-      <link>http://localhost:1313/tags/violin/</link>
-      <pubDate>Thu, 04 Jun 2026 16:31:04 +0000</pubDate>
-      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
-      <guid>http://localhost:1313/tags/violin/</guid>
       <description></description>
       
     </item>

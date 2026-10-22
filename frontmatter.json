@@ -216,10 +216,6 @@
   "frontMatter.preview.host": "http://localhost:1313",
   "frontMatter.content.pageFolders": [
     {
-      "title": "content",
-      "path": "[[workspace]]/content"
-    },
-    {
       "title": "posts",
       "path": "[[workspace]]/content/posts"
     }
@@ -327,7 +323,7 @@
         "## Socials",
         "",
         "",
-        "- {{< icon \"Instagram\" >}} [adriandelima.music](https://www.instagram.com/adriandelima.music)",
+        "- {{< icon \"instagram\" >}} [adriandelima.music](https://www.instagram.com/adriandelima.music)",
         "- {{< icon \"youtube\" >}} [@AdriandelimaMusic](https://www.youtube.com/@AdriandelimaMusic)"
       ],
       "fields": []
@@ -336,14 +332,15 @@
       "description": "Add an image",
       "body": [
         "{{< figure",
-        "    src=\"image_source.jpg\"",
-        "    alt=\"Alt text\"",
-        "    caption=\"Photo by [Jr Korpa](https://unsplash.com/@jrkorpa) on [Unsplash](https://unsplash.com/)\"",
+        "    src=\"[[&mediaUrl]]\"",
+        "    alt=\"[[alt]]\"",
+        "    caption=\"[[caption]]\"",
         "    >}}",
         "",
         ""
       ],
-      "fields": []
+      "fields": [],
+      "isMediaSnippet": true
     },
     "Carousel": {
       "description": "image carousel. Gallery should be inside article folder",
@@ -355,11 +352,19 @@
       "body": [
         "<div class=\"toc-only\">",
         "",
-        "## Heading name here",
+        "## [[Heading name here]]",
         "",
         "</div>"
       ],
-      "fields": []
+      "fields": [
+        {
+          "name": "Heading name here",
+          "title": "Heading name here",
+          "type": "string",
+          "single": true,
+          "default": ""
+        }
+      ]
     },
     "Accordion": {
       "description": "A collapsible accordion for content",
@@ -374,6 +379,19 @@
         "{{< /accordion >}}"
       ],
       "fields": []
+    },
+    "Youtube Video Embed": {
+      "description": "Embed for youtube videos. Put the ID in the end",
+      "body": "{{< youtube [[Video ID]] >}}",
+      "fields": [
+        {
+          "name": "Video ID",
+          "title": "Video ID",
+          "type": "string",
+          "single": true,
+          "default": ""
+        }
+      ]
     }
   },
   "frontMatter.website.host": "https://adriandelima.github.io/",

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gabriel on Adrian de Lima</title>
+    <link>http://localhost:1313/tags/gabriel/</link>
+    <description>Recent content in Gabriel on Adrian de Lima</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <managingEditor>adriandelima.musician@gmail.com (Adrian de Lima)</managingEditor>
+    <webMaster>adriandelima.musician@gmail.com (Adrian de Lima)</webMaster>
+    <copyright>&amp;copy; Adrian de Lima 2026</copyright>
+    <lastBuildDate>Thu, 22 Oct 2026 19:59:17 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/gabriel/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Gabriel&#39;s Oboe</title>
+      <link>http://localhost:1313/posts/gabriels-oboe/</link>
+      <pubDate>Thu, 22 Oct 2026 19:59:17 +0000</pubDate>
+      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
+      <guid>http://localhost:1313/posts/gabriels-oboe/</guid>
+      <description></description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/gabriels-oboe/feature*.png" />
+    </item>
+    
+  </channel>
+</rss>
