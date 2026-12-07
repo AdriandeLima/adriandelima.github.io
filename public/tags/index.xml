@@ -152,36 +152,6 @@
     </item>
     
     <item>
-      <title>Composition</title>
-      <link>http://localhost:1313/tags/composition/</link>
-      <pubDate>Thu, 30 Jul 2026 23:14:21 +0000</pubDate>
-      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
-      <guid>http://localhost:1313/tags/composition/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Library Music</title>
-      <link>http://localhost:1313/tags/library-music/</link>
-      <pubDate>Thu, 30 Jul 2026 23:14:21 +0000</pubDate>
-      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
-      <guid>http://localhost:1313/tags/library-music/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Trailer Music</title>
-      <link>http://localhost:1313/tags/trailer-music/</link>
-      <pubDate>Thu, 30 Jul 2026 23:14:21 +0000</pubDate>
-      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
-      <guid>http://localhost:1313/tags/trailer-music/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>Orchestral</title>
       <link>http://localhost:1313/tags/orchestral/</link>
       <pubDate>Thu, 04 Jun 2026 16:31:04 +0000</pubDate>
@@ -277,6 +247,16 @@
       <pubDate>Fri, 27 Mar 2026 17:58:34 +0000</pubDate>
       <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
       <guid>http://localhost:1313/tags/elgar-concert-hall/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Composition</title>
+      <link>http://localhost:1313/tags/composition/</link>
+      <pubDate>Wed, 11 Feb 2026 03:00:00 +0000</pubDate>
+      <author>adriandelima.musician@gmail.com (Adrian de Lima)</author>
+      <guid>http://localhost:1313/tags/composition/</guid>
       <description></description>
       
     </item>
